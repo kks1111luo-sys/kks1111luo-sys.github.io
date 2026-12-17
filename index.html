@@ -7,7 +7,7 @@
 <meta name="description" content="探索台灣特色景點，用儀表板交叉分析地區、主題、季節與預算，線上規劃並分享你的台灣旅遊行程。">
 <style>
 :root{--bg:#f4f7f5;--card:#fff;--ink:#17352e;--muted:#687a74;--brand:#0c7a5c;--brand2:#f59e0b;--accent:#e4572e;--line:#dfe8e3;--soft:#e8f3ee;--dark:#0d2b24;--radius:18px;--shadow:0 10px 30px rgba(13,43,36,.10)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:hidden;max-width:100%}img{max-width:100%}body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
 a{color:var(--brand)}button,input,select,textarea{font:inherit}button{cursor:pointer}
 header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{max-width:1280px;margin:auto;display:flex;align-items:center;gap:18px;padding:12px 20px;flex-wrap:wrap}
@@ -26,7 +26,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdro
 .hero p{font-size:clamp(16px,2vw,20px);max-width:720px;line-height:1.7;margin:0 0 24px}
 .hero-stats{display:flex;gap:12px;flex-wrap:wrap}.hero-stats div{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(8px);border-radius:14px;padding:12px 18px}
 .hero-stats b{font-size:24px;display:block}.hero-stats span{font-size:13px;opacity:.9}
-main{max-width:1280px;margin:auto;padding:28px 20px 70px}
+main{max-width:1280px;width:100%;margin:auto;padding:28px 20px 70px}.card{min-width:0}.grid>*{min-width:0}
 section{margin-bottom:38px}h2{font-size:30px;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 18px;line-height:1.7}
 .grid{display:grid;gap:16px}.kpis{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
